@@ -12,7 +12,7 @@ using rakuraku_functions.Models;
 using rakuraku_functions.Tests.Helpers;
 using Microsoft.Extensions.DependencyInjection;
 using Azure.Core.Serialization;
-namespace rakuraku_functions.Tests.Unit;
+namespace rakuraku_functions.Tests.Unit.Announcements;
 public class CreateAnnouncementFunctionTests
 {
     private static FunctionContext CreateMockFunctionContext()
